@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+__pycache__/
+
+# Runs that were stopped early because of daily limits. Not used in any result.
+data/main-*.jsonl
+!data/main-ministral-*.jsonl
+data/results-main.json
+data/results-pilot.json
+data/pilot-qwen3.8-27b-think.jsonl
+data/pilot-dropped/
+data/pilot-v1/
+data/set-aside/
+
+# Working notes, gateway logs and drafts
+data/*.log
+data/gateway-models.txt
+website/BRIEF.md
+paper/*
+!paper/collect_numbers.py
+!paper/figures/
+paper/figures/*
+!paper/figures/figure-data.json
+reports/themed/report.html

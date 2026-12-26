@@ -1,0 +1,11 @@
+[
+ {"name": "mistral-small-3.1-24b", "id": "mistral-small-3.1-24b", "served": ["cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct"]},
+ {"name": "llama-3.3-70b", "id": "llama-3.3-70b-fp8-fast", "served": ["cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast"]},
+ {"name": "qwen3.8-27b", "id": "qwen3.8-27b", "served": ["groq/qwen/qwen3.8-27b"], "max_tokens": 2000},
+ {"name": "gpt-oss-20b-low", "id": "gpt-oss-20b", "served": ["groq/openai/gpt-oss-20b"], "max_tokens": 3000, "extra": {"reasoning_effort": "low"}, "short": true},
+ {"name": "gpt-oss-120b-low", "id": "gpt-oss-120b", "served": ["groq/openai/gpt-oss-120b"], "max_tokens": 3000, "extra": {"reasoning_effort": "low"}, "short": true},
+ {"name": "ministral-3b", "id": "ministral-3b", "served": ["mistral/ministral-3b-2512", "mistral/ministral-3b-latest"]},
+ {"name": "ministral-8b", "id": "ministral-8b", "served": ["mistral/ministral-8b-2512", "mistral/ministral-8b-latest"]},
+ {"name": "ministral-14b", "id": "ministral-14b", "served": ["mistral/ministral-14b-2512", "mistral/ministral-14b-latest"]},
+ {"name": "qwen3.8-27b-think", "id": "qwen3.8-27b", "served": ["groq/qwen/qwen3.8-27b"], "max_tokens": 4000, "extra": {"reasoning_effort": "low"}, "short": true}
+]
