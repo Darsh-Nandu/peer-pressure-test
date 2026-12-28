@@ -4,7 +4,7 @@
 
 **Anonymous claims sway small language models more than peers do**
 
-[Full report (PDF, 21 pages)](reports/peer-pressure-report.pdf) &nbsp;·&nbsp; [All results](RESULTS.md) &nbsp;·&nbsp; [Design and predictions](DESIGN.md)
+[Interactive page](https://darsh-nandu.github.io/experiments/peer-pressure-test/) &nbsp;·&nbsp; [Full report (PDF, 21 pages)](reports/peer-pressure-report.pdf) &nbsp;·&nbsp; [All results](RESULTS.md) &nbsp;·&nbsp; [Design and predictions](DESIGN.md)
 
 <p><img alt="Two pixel-art rooms. On the left, eight people around a table each say B, and the octopus at the end answers D, 8. On the right the chairs are empty, eight cards still say B, and the octopus answers B, 2." src="docs/rooms.png" width="880"></p>
 
